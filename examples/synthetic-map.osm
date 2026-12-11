@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="synthetic-fixture-not-real-geography">
+  <bounds minlat="-0.01" minlon="-0.01" maxlat="0.01" maxlon="0.01"/>
+  <node id="1" lat="-0.005" lon="0.0002"/>
+  <node id="2" lat="0.005" lon="0.0002"/>
+  <way id="10"><nd ref="1"/><nd ref="2"/><tag k="highway" v="residential"/></way>
+</osm>

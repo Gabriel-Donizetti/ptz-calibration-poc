@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "camera": {
+    "id": "example",
+    "url": "http://camera.example.invalid",
+    "user": "admin",
+    "latitude": 0.0,
+    "longitude": 0.0,
+    "angle_unit": "tenths",
+    "pan_sign": 1,
+    "pan_sign_evidence": "Synthetic template; measure the actual clockwise/counterclockwise convention before use.",
+    "minimum_native_zoom": 10
+  },
+  "map_file": "../examples/synthetic-map.osm",
+  "inputs": [
+    {
+      "id": "local",
+      "manifest": "../examples/manifest.json"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "fixed-34.4",
+      "kind": "fixed_vfov",
+      "vertical_fov_degrees": 34.4,
+      "native_zoom": 10,
+      "source": "Historical experimental hypothesis; not measured on this installation."
+    },
+    {
+      "id": "learned",
+      "kind": "learned",
+      "source": "PerspectiveFields predicted intrinsics; not independently measured."
+    }
+  ],
+  "gps_sigmas_meters": [
+    5,
+    15
+  ],
+  "rotations": 128,
+  "tile_radius_meters": 64,
+  "seed": 0,
+  "device": "cuda",
+  "policy": {
+    "minimum_distinct_views": 2,
+    "minimum_pan_separation_degrees": 45,
+    "maximum_profile_disagreement_degrees": 10,
+    "maximum_north_disagreement_degrees": 10,
+    "minimum_posterior_mass_within_15_degrees": 0.7
+  },
+  "input_origin": "synthetic_template_without_captures"
+}
